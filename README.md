@@ -134,7 +134,7 @@ graph TB
     ProductService -->|CRUD Operations|ProductData
     
     %% Styling
-    classDef service fill:#e1f5fe,stroke:#023047,color:#ffffff
+    classDef service fill:#232323,stroke:#023047,color:#ffffff
     classDef data fill:#f3f4f6,stroke:#6c757d,color:#000000
     classDef client fill:#28a745,stroke:#1e7e34,color:#ffffff
     
