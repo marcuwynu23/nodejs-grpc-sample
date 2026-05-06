@@ -161,6 +161,32 @@ cd ../service2
 npm install
 ```
 
+### 3. Automation with Auto
+
+For automated development and testing, use the [Auto](https://github.com/marcuwynu23/Auto) tool:
+
+**Install Auto:**
+```bash
+# Download the latest release binary from GitHub
+# Visit: https://github.com/marcuwynu23/Auto/releases
+# Download the appropriate binary for your platform
+# Add the binary to your PATH
+```
+
+**Available Commands:**
+```bash
+# Start both services in development mode and run tests
+auto dev
+```
+
+**Manual Commands (without Auto):**
+```bash
+# Development mode (with auto-reload)
+cd service1 && npm run dev
+cd service2 && npm run dev
+cd app && npm run dev
+```
+
 ## Running the Services
 
 ### Start Both Services
