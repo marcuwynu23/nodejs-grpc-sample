@@ -1,0 +1,23 @@
+{
+  "name": "grpc-sample-app",
+  "version": "1.0.0",
+  "description": "Shared utilities and resources for gRPC services",
+  "main": "test-services.js",
+  "scripts": {
+    "test": "tsx test-services.ts",
+    "dev": "tsx --watch test-services.ts"
+  },
+  "keywords": ["grpc", "microservices", "typescript", "nodejs"],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.3",
+    "@grpc/proto-loader": "^0.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
