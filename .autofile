@@ -1,0 +1,5 @@
+dev {
+    cd service1 && npm run dev
+    cd service2 && npm run dev
+    cd app && npm run test
+}
